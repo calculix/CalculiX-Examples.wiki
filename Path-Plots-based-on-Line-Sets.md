@@ -1,4 +1,4 @@
-# Path Plots Along Sets of Lines or Combined Lines
+# Path Plots Along a Line or Combined Line
  
 The implementation of this feature has been sponsored by [Fachhochschule Brandenburg](www.fh-brandenburg.de).
 
