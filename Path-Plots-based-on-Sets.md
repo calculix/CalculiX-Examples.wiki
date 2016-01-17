@@ -1,10 +1,10 @@
-# Path Plots Along a Line or Combined Line
+# Path Plots Defined By Lines or Nodes
  
-The implementation of this feature has been sponsored by [Fachhochschule Brandenburg](www.fh-brandenburg.de).
+The implementation of this feature in CGX 2.10 has been supported by [Brandenburg University of Applied Sciences](https://www.fh-brandenburg.de).
 
 In previous versions of CGX, path plots could be defined only using sequences of nodes, which had to be specified explicitly using the `seq` command or it's interactive counterpart `qseq`. This did not allow to automatically create path plots for variable mesh densities.
 
-Now it is ppssible to sample the currently displayed result entity along a line or a combined line.
+Now it is possible to sample the currently displayed result entity along a line or a combined line or along the 
 
     graph <set> +|-
 
