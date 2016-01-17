@@ -1,3 +1,7 @@
+[[Axisymmetric models|#expanding-axisymmetric-models]]
+
+[[Mirror symmetry|#expanding-mirror-symmetry]]
+
 ## Expanding Axisymmetric Models
 
 You can expand axisymmetric models with the swep command in CGX 2.10. You have to use 2D-output in CCX.
