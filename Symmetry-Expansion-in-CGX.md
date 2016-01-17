@@ -30,7 +30,7 @@ It expands a base model in all three directions and plots the expanded parts in 
 
 [Inflation of a square pillow](https://github.com/mkraska/CalculiX-Examples/tree/master/Pillow) 
 
-<img src="https://github.com/mkraska/CalculiX-Examples/raw/master/Pillow/expanded2.png" width="400" title="Magnitude of displacement, expanded model">
+<img src="https://github.com/mkraska/CalculiX-Examples/raw/master/Pillow/expanded2.png" width="330" title="Magnitude of displacement, expanded model">
 
 ### Example 2
 
@@ -43,8 +43,13 @@ It expands a base model in all three directions and plots the expanded parts in 
 
 [4-point bending of a sandwich structure](https://github.com/mkraska/CalculiX-Examples/tree/master/NonLinear/Sandwichtest) 
 
-<img src="https://github.com/mkraska/CalculiX-Examples/blob/master/NonLinear/Sandwichtest/Refs/mesh.png" width="400" title="Base model">
-<img src="https://github.com/mkraska/CalculiX-Examples/blob/master/NonLinear/Sandwichtest/Refs/PE-expanded.png" width="400" title="Equivalent strain, expanded model">
+<img 
+src="https://github.com/mkraska/CalculiX-Examples/blob/master/NonLinear/Sandwichtest/Refs/mesh.png" 
+width="330" 
+title="Base model">
+<img 
+src="https://github.com/mkraska/CalculiX-Examples/blob/master/NonLinear/Sandwichtest/Refs/PE-expanded.png" width="330" 
+title="Equivalent strain, expanded model">
 
 Here, the colored plot in the base model has been limited to the sandwich core. 
     
