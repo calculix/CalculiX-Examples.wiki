@@ -18,7 +18,7 @@ Example [Drahtbiegen/Zug](https://github.com/mkraska/CalculiX-Examples/tree/mast
 
 We want to plot the plastic equivalent strain (PE) along the centerline from the end to the necking zone and from there in radial direction along the cross section. 
 
-First, we define the path based on the available node set definitions from the CCX input file. The set `rad` is not used in the input and therefore is loaded separately:
+**Read data and set definitions**. First, we define the path based on the available node set definitions from the CCX input file. The set `rad` is not used in the input and therefore is loaded separately:
 
 ```
 read Zug.frd
@@ -26,14 +26,14 @@ read Zug.inp nom
 read rad.nam inp
 ```
 
-The upper end of the center line is found as the intersection of the sets `Ntop` and `Nsym`. The second point is the origin and the third point is given by the location of the node in set `Nrad`, which was defined for this purpose in the pre-processing script.
+**Define points**: The upper end of the center line is found as the intersection of the sets `Ntop` and `Nsym`. The second point is the origin and the third point is given by the location of the node in set `Nrad`, which was defined for this purpose in the pre-processing script.
 ```
 seti cp n Ntop Nsym
 pnt cp cp
 pnt p0 0 0 0
 pnt rad Nrad
 ```
-Note that the points are defined based on the initial co-ordinates of the nodes. Had we selected a dataset and switched on the displaced shape (`view disp`), then the deformed co-ordinates would have been used.
+**Define the combined line**: Note that the points are defined based on the initial co-ordinates of the nodes. Had we selected a dataset and switched on the displaced shape (`view disp`), then the deformed co-ordinates would have been used.
 
 Now the points are used to define lines and these lines are joined into a combined line. For use in the path plot the combined line must be stored in a set. As in meshing, the line division options and commands can be applied. The line division defines the sampling points of the plot.
 ```
@@ -43,7 +43,7 @@ seto path
  lcmb ! - l1 + l2
 setc
 ```
-To actually produce the path plot, select a data set and issue the graph command. This produces a postscript image, which we convert to png for display in the web. 
+**Create the plot**: To actually produce the path plot, select a data set and issue the graph command. This produces a postscript image, which we convert to png for display in the web. 
 ```
 ds -0 e 1
 graph path +
