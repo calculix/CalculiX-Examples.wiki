@@ -12,13 +12,13 @@ Set `<2Dset>` is swept together with the results and then deleted. The new eleme
 
 ### Command Template
 
-Just plot the full expansion
+To plot the full expansion:
 
-    swep base new rot y 360 40
+    swep all new rot y 360 40
     trfm cyl y
     plot fv all
 
-To plot a partial expansion in grey and the colored base region
+To plot a partial expansion in grey and the colored base region:
 
     seta base all
     copy base 2D tra 0 0 0.001
