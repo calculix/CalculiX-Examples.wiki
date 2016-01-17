@@ -1,6 +1,6 @@
-[[Axisymmetric models|#expanding-axisymmetric-models]]
+Making use of problem symmetries can significantly reduce the model size and complexity. However, sometimes it is useful, to display the full model. This page explains how to do that.
 
-[[Mirror symmetry|#expanding-mirror-symmetry]]
+To enable these procedures, some new functions in CGX were required. Their development was supported by University of Applied Sciences Brandenburg, Germany.
 
 ## Expanding Axisymmetric Models
 
