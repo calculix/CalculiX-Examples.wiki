@@ -25,7 +25,7 @@ To plot a partial expansion in grey and the colored base region:
     swep base new rot y 270 30
     trfm cyl y
     plot f new n
-    plus fv 2D
+    plus ev 2D
     
 
 ### Example 1
