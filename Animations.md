@@ -23,8 +23,6 @@ Command | Action
 :---------------------     | :---
 `ds <ds> a` | Animate the dataset `<ds>` (just the displacements, no colouring). Autoscaling of displacements is activated.
 `ds <ds> a <e>` | Animate the dataset `<ds>` colored by entity `<e>`. Autoscaling of displacements is activated.
-`ds <ds> ah` | Animate the time history starting with `<ds>` (just the displacements, no colouring). Autoscaling of displacements is activated.
-`ds <ds> ah <e>` | Animate the time history starting with `<ds>` colored by entity `<e>`. Autoscaling of displacements is activated.
 
 ## Example: Animation of Mode Shapes
 
@@ -37,5 +35,13 @@ Command | Action
 `anim tune 2` | Double the amplitude of the animation to see it more clearly
 `PageDown|PageUp` | Browse through the mode shapes stored in the results file.
 
+# Animation of a Series of Datasets
+Command | Action
+:---------------------     | :---
+`ds <ds> ah` | Animate the time history starting with `<ds>` (just the displacements, no colouring). Autoscaling of displacements is activated.
+`ds <ds> ah <e>` | Animate the time history starting with `<ds>` colored by entity `<e>`. Autoscaling of displacements is activated.
 
-
+# Saving the Animation to a File
+Command | Action
+:---------------------     | :---
+`movi frames auto` | Record all frames of the immediately following animation command (`ds`) to file _movie.gif_ 
