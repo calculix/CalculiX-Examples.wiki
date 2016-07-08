@@ -11,7 +11,7 @@ An alternative to animations is interactive browsing through the time history wi
 
 # General Options
 Command | Menu | Action
-:--     | :--  | :----
+:--------------------     | :--  | :----
 `anim model [on|off]` | **Animate> Toggle Static Model Edges** | Display of undeformed model edges
 `anim elem [on|off]` | **Animate> Toggle Static Element Edges** | Display of undeformed element edges
 `anim real [on|off]` | **Animate> Toggle Real Displacements** | Displacement scaling. Off: Autoscaling and sinusoidal time function. On: User defined scaling and rectified sinusoidal time function.
