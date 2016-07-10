@@ -1,3 +1,5 @@
 Welcome to the CalculiX-Examples wiki!
 
-See the Pages button at the right for a list of available pages.
+* [Animations](Animations)
+* [Path Plots based on Sets](Path Plots based on Sets)
+* [Symmetry Expansion in CGX](Symmetry Expansion in CGX)
