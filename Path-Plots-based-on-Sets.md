@@ -4,13 +4,13 @@ The implementation of this feature in CGX 2.10 has been supported by [Brandenbur
 
 In previous versions of CGX, path plots could be defined only using sequences of nodes, which had to be specified explicitly using the `seq` command or it's interactive counterpart `qseq`. This did not allow to automatically create path plots for variable mesh densities.
 
-Now it is possible to sample the currently displayed result entity along a line or a combined line or along the 
+Now it is possible to sample the currently displayed result entity along a line or a combined line or along the nodes of a node set (sorted by distance from origin)
 
     graph <set> +|-
 
 `<set>` contains a single line or combined line, the sign indicates the sampling direction.
 
-## Example
+## Example for Definition by Line
 
 Example [Drahtbiegen/Zug](https://github.com/mkraska/CalculiX-Examples/tree/master/Drahtbiegen/Zug) shows an axisymmetric model of a tensile test with necking. 
 
