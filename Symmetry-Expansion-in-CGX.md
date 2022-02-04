@@ -95,7 +95,7 @@ It expands a base model in all three directions and plots the expanded parts in 
 
 [Inflation of a square pillow](https://github.com/mkraska/CalculiX-Examples/tree/master/Pillow) 
 
-<img src="https://github.com/mkraska/CalculiX-Examples/raw/master/Pillow/expanded2.png" width="330" title="Magnitude of displacement, expanded model">
+<img src="https://github.com/mkraska/CalculiX-Examples/blob/master/Pillow/Refs/expanded-s8r.png" width="330" title="Magnitude of displacement, expanded model">
 
 ### Example 2
 
