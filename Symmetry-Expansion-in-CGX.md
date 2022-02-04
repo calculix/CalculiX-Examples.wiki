@@ -102,7 +102,7 @@ It expands a base model in all three directions and plots the expanded parts in 
 [IShrinkage model for weld distortion](https://github.com/mkraska/CalculiX-Examples/tree/master/Thermal/Thermal%20distortion) 
 
 <img src="https://github.com/mkraska/CalculiX-Examples/raw/master/Thermal/Thermal%20distortion/parts.png" width="330" title="base model">
-<img src="https://github.com/mkraska/CalculiX-Examples/raw/master/Thermal/Thermal%20distortion/SE-tie-exp.png" width="330" title="Equivalent stress, expanded model">
+<img src="https://github.com/mkraska/CalculiX-Examples/blob/master/Thermal/Thermal%20distortion/pc-ss-SE.png" width="330" title="Equivalent stress, expanded model">
 
 ### Example 3
 
