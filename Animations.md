@@ -33,7 +33,7 @@ Command | Action
 `ds 1 a` |Animate the first mode shape
 `ds 1 e 4` | Animate the dataset first mode shape colored by the displacement magnitude
 `anim tune 2` | Double the amplitude of the animation to see it more clearly
-`PageDown|PageUp` | Browse through the mode shapes stored in the results file.
+`PageDown\|PageUp` | Browse through the mode shapes stored in the results file.
 
 # Animation of a Series of Datasets
 Command | Action
