@@ -67,9 +67,9 @@ This created a full colored plot of the expanded region (right image above)
 
 This creates a shaded plot of the expanded region with a superimposed color plot of the (shifted) base region. In the left image above, also the nodes in the base region are marked, in order to visualize the element type (with or without midside nodes)
 
-   plot f new n
-   plus ev 2D
-   plus n 2D
+    plot f new n
+    plus ev 2D
+    plus n 2D
 
 ## Expanding Mirror Symmetry
 In CGX 2.10 the mirror copy function has been simplified. Now it is sufficient to just specify the normal axis to the mirror plane:
